@@ -82,7 +82,6 @@ button { color: inherit; }
 .company-copy > p:not(.eyebrow), .services-copy > p:not(.eyebrow):not(.lead) { color: var(--muted); font-size: 13px; line-height: 1.95; }
 .text-link { display: inline-flex; align-items: center; gap: 15px; margin-top: 20px; padding-bottom: 7px; border-bottom: 1px solid var(--orange); color: var(--white); font-size: 10px; font-weight: 500; letter-spacing: .11em; text-transform: uppercase; transition: color .2s ease; }
 .text-link:hover { color: var(--orange); }
-.text-link span { color: var(--orange); font-size: 16px; }
 .company-visual { position: relative; min-height: 530px; padding: 0 35px 35px 0; }
 .image-frame { position: relative; overflow: hidden; background: #28231f; }
 .image-frame-large { height: 500px; border-radius: 22px; }
@@ -90,8 +89,6 @@ button { color: inherit; }
 .company-visual:hover .image-frame img { transform: scale(1.035); }
 .image-frame::after { position: absolute; inset: 0; border: 1px solid rgba(248,153,67,.45); border-radius: inherit; content: ''; pointer-events: none; }
 .visual-note { position: absolute; right: 0; bottom: 0; display: flex; width: 210px; min-height: 145px; align-items: center; justify-content: center; padding: 22px; border-radius: 20px; background: var(--orange); color: var(--black); font-size: 12px; font-weight: 500; line-height: 1.5; text-align: center; }
-.visual-number { position: absolute; top: 17px; right: 0; color: rgba(255,255,255,.75); font-size: 10px; letter-spacing: .12em; writing-mode: vertical-rl; }
-.visual-number i { color: var(--orange); font-style: normal; }
 .value-strip { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 88px; border-top: 1px solid rgba(255,255,255,.16); border-bottom: 1px solid rgba(255,255,255,.16); }
 .value-strip > div { display: flex; min-height: 76px; align-items: center; gap: 18px; padding: 10px 22px; color: #ddd8d2; font-size: 11px; letter-spacing: .05em; }
 .value-strip > div + div { border-left: 1px solid rgba(255,255,255,.16); }
@@ -233,7 +230,6 @@ button { color: inherit; }
   .company-visual { min-height: 390px; padding-right: 25px; padding-bottom: 25px; }
   .image-frame-large { height: 365px; }
   .visual-note { width: 180px; min-height: 110px; padding: 16px; font-size: 10px; }
-  .visual-number { top: 12px; font-size: 8px; }
   .value-strip { grid-template-columns: 1fr; margin-top: 54px; }
   .value-strip > div { min-height: 57px; padding-inline: 6px; }
   .value-strip > div + div { border-top: 1px solid rgba(255,255,255,.13); border-left: 0; }
