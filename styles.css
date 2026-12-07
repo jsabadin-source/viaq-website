@@ -186,7 +186,7 @@ button { color: inherit; }
   .main-navigation a { font-size: 9px; letter-spacing: .12em; }
   .header-cta { padding: 10px 14px; font-size: 9px; }
   .section-grid, .services-layout { gap: 48px; }
-  .company-visual { min-height: 0; padding: 0; }
+  .company-visual { min-width: 0; min-height: 0; padding: 0; }
   .image-frame-large { width: min(100%, 242px); height: 430px; }
   .visual-note { position: relative; right: auto; bottom: auto; margin: 18px 0 0 auto; }
   .services-visual { min-height: 500px; }
