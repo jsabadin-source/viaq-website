@@ -14,5 +14,6 @@ O repositório é publicado pelo GitHub Pages a partir da branch `main`, pasta r
 - `logo-viaq.png`, `slide-01.jpg` a `slide-04.jpg` — imagens do banner
 - `product-curtains.jpg`, `product-blinds.jpg`, `product-pillows.jpg` — imagens dos cartões de produtos
 - `service-cleaning.jpg` — imagem da seção de serviços
+- `company-video.mp4` — vídeo da seção Empresa, sem dependência do player do Instagram
 
 Os arquivos são estáticos e podem ser enviados a uma hospedagem compartilhada compatível com HostGator.
