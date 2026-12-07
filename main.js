@@ -5,7 +5,6 @@
 
   const slides = Array.from(document.querySelectorAll('[data-slide]'));
   const dots = Array.from(document.querySelectorAll('[data-slide-to]'));
-  const currentSlide = document.getElementById('current-slide');
   const previousButton = document.querySelector('[data-slider-prev]');
   const nextButton = document.querySelector('[data-slider-next]');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -30,7 +29,6 @@
       else dot.removeAttribute('aria-current');
     });
 
-    if (currentSlide) currentSlide.textContent = String(activeSlide + 1).padStart(2, '0');
   }
 
   function startSlider() {
