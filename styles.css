@@ -260,7 +260,7 @@ button { color: inherit; }
 @media (max-width: 390px) {
   .brand { width: 108px; }
   .header-cta { padding: 8px 10px; font-size: 7px; }
-  .hero { min-height: 483px; }
+  .hero { min-height: 455px; }
   .hero h1, .hero h2 { font-size: 32px; }
   .hero-bottom { align-items: flex-start; flex-direction: column; gap: 14px; }
   .slider-controls { align-self: flex-end; }
