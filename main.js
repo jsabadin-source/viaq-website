@@ -7,7 +7,6 @@
   const dots = Array.from(document.querySelectorAll('[data-slide-to]'));
   const previousButton = document.querySelector('[data-slider-prev]');
   const nextButton = document.querySelector('[data-slider-next]');
-  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let activeSlide = 0;
   let sliderTimer = null;
 
@@ -32,9 +31,17 @@
   }
 
   function startSlider() {
-    if (reducedMotion || slides.length < 2 || document.hidden) return;
-    window.clearInterval(sliderTimer);
-    sliderTimer = window.setInterval(() => showSlide(activeSlide + 1), 7000);
+    window.clearTimeout(sliderTimer);
+    if (slides.length < 2 || document.hidden) return;
+    sliderTimer = window.setTimeout(() => {
+      showSlide(activeSlide + 1);
+      startSlider();
+    }, 7000);
+  }
+
+  function stopSlider() {
+    window.clearTimeout(sliderTimer);
+    sliderTimer = null;
   }
 
   previousButton?.addEventListener('click', () => { showSlide(activeSlide - 1); startSlider(); });
@@ -44,9 +51,12 @@
     startSlider();
   }));
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden) window.clearInterval(sliderTimer);
+    if (document.hidden) stopSlider();
     else startSlider();
   });
+  window.addEventListener('pageshow', startSlider);
+  window.addEventListener('focus', startSlider);
+  window.addEventListener('pagehide', stopSlider);
   startSlider();
 
   const menuToggle = document.querySelector('.menu-toggle');
